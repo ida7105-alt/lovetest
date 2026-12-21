@@ -135,7 +135,7 @@ ${R(60,40,1)}${R(220,40,4)}${R(60,200,3)}${R(220,200,2)}
 async function share(){
 const sc=ans.map(a=>a.reduce((x,y)=>x+y,0));const m=Math.max(...sc);
 const t=sc.map((v,i)=>v==m?T[i].n:"").filter(Boolean).join("、");
-const url="https://claude.ai/artifact/WWNBHtLsbYj7bb5r9WDAdj";
+const url="https://ida7105-alt.github.io/lovetest/";
 const text=`我的戀愛性格是「${t}」，你也來測測看！`;
 const sm=document.getElementById("sm");
 try{if(navigator.share){await navigator.share({title:"戀愛性格測驗",text,url});return;}}catch(e){if(e&&e.name=="AbortError")return;}
